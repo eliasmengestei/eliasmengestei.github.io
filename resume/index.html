@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Download the résumé of Elias Mengestei." />
+  <meta name="theme-color" content="#171426" />
+  <title>Resume | Elias Mengestei</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../assets/css/styles.css" />
+</head>
+<body>
+  <canvas id="stars" aria-hidden="true"></canvas>
+  <header class="navbar" id="top">
+    <a class="logo" href="../index.html" aria-label="Elias home"><span>E</span></a>
+    <button class="menu-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links"><i></i><i></i><i></i></button>
+    <nav id="nav-links" aria-label="Main navigation">
+      <a href="../index.html#about"><span>♙</span> About</a>
+      <a href="../projects/index.html"><span>▣</span> Projects</a>
+      <a class="active-page" href="../resume/index.html"><span>▤</span> Resume</a>
+      <a href="../blogs/index.html"><span>◔</span> Blogs</a>
+    </nav>
+  </header>
+
+  <main class="resume-page container">
+    <section class="resume-content simple-resume reveal">
+      <p class="resume-loading">Resume ready.</p>
+      <div class="resume-actions">
+        <a class="download-cv" href="Elias-Mengestei-Resume.pdf" download="Elias-Mengestei-Resume.pdf" type="application/pdf" data-resume-download>↓ Download CV</a>
+      </div>
+    </section>
+  </main>
+
+  <footer><p>Copyright © <span id="year"></span> Elias</p><div><a href="https://github.com/eliasmengestei" target="_blank" rel="noopener noreferrer">GitHub</a><a href="https://www.linkedin.com/in/elias-mengestei75" target="_blank" rel="noopener noreferrer">LinkedIn</a></div></footer>
+  <script src="../assets/js/page.js"></script>
+</body>
+</html>

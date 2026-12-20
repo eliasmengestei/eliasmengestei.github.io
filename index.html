@@ -1,0 +1,267 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Personal portfolio of a full-stack developer." />
+  <meta name="theme-color" content="#171426" />
+  <title>Your Name | Full-Stack Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Space+Mono:wght@400;700&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+
+<body>
+  <canvas id="stars" aria-hidden="true"></canvas>
+  <header class="navbar" id="top">
+    <a class="logo" href="#home" aria-label="Elias home"><span>E</span></a>
+    <button class="menu-toggle" aria-label="Open menu" aria-expanded="false"
+      aria-controls="nav-links"><i></i><i></i><i></i></button>
+    <nav id="nav-links" aria-label="Main navigation">
+      <a href="index.html#about"><span>♙</span> About</a>
+      <a href="projects/index.html"><span>▣</span> Projects</a>
+      <a href="resume/index.html"><span>▤</span> Resume</a>
+      <a href="blogs/index.html"><span>◔</span> Blogs</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero container" id="home">
+      <div class="hero-copy reveal">
+        <p class="overline"><span></span></p>
+        <h1>Hey, I'm <strong>Elias</strong> <span class="wave">👋</span></h1>
+        <p class="hero-line">I'm a problem solver who enjoys learning and sharing knowledge.</p>
+        <p class="hero-line">My fields of interest include building new <em>Web Technologies and Products</em> as well
+          as <em>cloud computing with AWS.</em></p>
+        <p class="hero-line">I also apply my passion for developing products with <em>Node.js</em> and <em>Modern
+            JavaScript Libraries and Frameworks</em> like <em>React.js</em> and <em>Next.js.</em></p>
+      </div>
+      <div class="profile-wrap reveal">
+        <div class="profile-ring">
+          <div class="profile-photo-frame"><img src="assets/images/resume_profile_2x2_600px.jpg"
+              alt="Professional portrait of Elias" /></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container" id="about">
+      <h2 class="about-blur-heading reveal"><span>Know Who</span> <strong>I'M</strong></h2>
+      <div class="about-grid">
+        <div class="about-copy reveal">
+          <p class="lead">I'm a <em>Full-Stack Developer</em> who loves <b>untangling technical puzzles and turning
+              ideas into reliable products.</b></p>
+          <p>With demo experience building websites and applications, I focus on clean interfaces, dependable systems,
+            and products that are simple for people to use.</p>
+          <div class="about-columns">
+            <div>
+              <h3>What I Bring to Your Team</h3>
+              <ul class="feature-list">
+                <li><span>🛠️</span>
+                  <p><b>Core Tech Skills:</b> React/Next.js frontends, Nest.js backends, AWS cloud setups.</p>
+                </li>
+                <li><span>🔄</span>
+                  <p><b>System Connector:</b> Special talent for making different tech pieces work together smoothly.
+                  </p>
+                </li>
+                <li><span>🚀</span>
+                  <p><b>Project Rescuer:</b> Great at finding stuck points and clearing them.</p>
+                </li>
+                <li><span>🤝</span>
+                  <p><b>Team Player:</b> Equally comfortable working solo or with teams.</p>
+                </li>
+              </ul>
+            </div>
+            <div>
+              <h3>Why Work With Me?</h3>
+              <ul class="feature-list">
+                <li><span>🗣️</span>
+                  <p><b>No Tech Jargon:</b> I explain complex things in plain English.</p>
+                </li>
+                <li><span>🏃</span>
+                  <p><b>Fast Starter:</b> Get up to speed with your project in days, not weeks.</p>
+                </li>
+                <li><span>🔧</span>
+                  <p><b>Fix-It Focus:</b> Love taking over tricky projects and making them work.</p>
+                </li>
+                <li><span>💡</span>
+                  <p><b>Problem Solver:</b> Turn challenges into opportunities quickly.</p>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+      <blockquote class="quote reveal">“The best way to predict the future is to create it.” <span>— Peter
+          Drucker</span></blockquote>
+    </section>
+
+    <section class="section credentials container" id="credentials">
+      <!-- <div class="section-heading centered reveal"><span>02.</span>
+        <h2>Learning & <strong>Credentials</strong></h2>
+      </div> -->
+      <!-- <div class="community-card reveal">
+        <div class="community-mark">&lt;/&gt;</div>
+        <div><small>COMMUNITY</small>
+          <h3>Developer Community Member</h3>
+          <p>Proud to learn in public, share knowledge, contribute to the developer community, and help others grow
+            through technology.</p>
+        </div> -->
+      </div>
+      <h3 class="subheading reveal">Certifications</h3>
+      <div class="cert-grid">
+        <article class="cert certificate-document reveal">
+          <a href="assets/documents/aws-ec2-training-certificate.pdf" target="_blank" rel="noopener noreferrer" aria-label="Open AWS Introduction to Amazon EC2 certificate">
+            <div class="certificate-thumbnail certificate-pdf-thumbnail">
+              <object data="assets/documents/aws-ec2-training-certificate.pdf#page=1&amp;toolbar=0&amp;navpanes=0" type="application/pdf" aria-label="AWS EC2 certificate preview"></object>
+              <span>View Certificate ↗</span>
+            </div>
+            <p>Introduction to Amazon EC2</p>
+            <small>AWS Training &amp; Certification</small>
+          </a>
+        </article>
+        <article class="cert certificate-document reveal">
+          <a href="assets/documents/certificate-ta5uz689awu6-1788595812.pdf" target="_blank" rel="noopener noreferrer" aria-label="Open uploaded completion certificate">
+            <div class="certificate-thumbnail certificate-pdf-thumbnail">
+              <object data="assets/documents/certificate-ta5uz689awu6-1788595812.pdf#page=1&amp;toolbar=0&amp;navpanes=0" type="application/pdf" aria-label="Completion certificate preview"></object>
+              <span>View Certificate ↗</span>
+            </div>
+            <p>Certificate of Completion</p>
+            <small>Professional Training</small>
+          </a>
+        </article>
+        <article class="cert certificate-document reveal">
+          <a href="assets/documents/20241027_114215.jpg" target="_blank" rel="noopener noreferrer" aria-label="Open Programming Fundamentals certificate">
+            <div class="certificate-thumbnail">
+              <img src="assets/documents/20241027_114215.jpg" alt="Udacity Programming Fundamentals certificate awarded to Elias Mengestei" />
+              <span>View Certificate ↗</span>
+            </div>
+            <p>Programming Fundamentals</p>
+            <small>Udacity · October 27, 2024</small>
+          </a>
+        </article>
+        <article class="cert certificate-placeholder reveal" aria-label="Reserved space for a future certificate">
+          <div class="certificate-placeholder-box"><b>+</b><span>Next Certificate</span><small>Coming soon</small></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section container" id="skills">
+      <div class="section-heading centered reveal"><span>03.</span>
+        <h2>Professional <strong>Skillset</strong></h2>
+      </div>
+      <div class="tech-grid" aria-label="Technology skills">
+        <article class="tech-card reveal">
+          <div class="tech-icon">⚛</div>
+          <h3>React</h3>
+          <p>Frontend</p>
+        </article>
+        <article class="tech-card reveal">
+          <div class="tech-icon">JS</div>
+          <h3>JavaScript</h3>
+          <p>Language</p>
+        </article>
+        <article class="tech-card reveal">
+          <div class="tech-icon">TS</div>
+          <h3>TypeScript</h3>
+          <p>Language</p>
+        </article>
+        <article class="tech-card reveal">
+          <div class="tech-icon">N</div>
+          <h3>Next.js</h3>
+          <p>Framework</p>
+        </article>
+        <article class="tech-card reveal">
+          <div class="tech-icon">⬡</div>
+          <h3>Node.js &amp; Express.js</h3>
+          <p>Backend</p>
+        </article>
+        <article class="tech-card reveal">
+          <div class="tech-icon">SQL</div>
+          <h3>MySQL2</h3>
+          <p>Database driver</p>
+        </article>
+        <article class="tech-card reveal">
+          <div class="tech-icon">DB</div>
+          <h3>PostgreSQL</h3>
+          <p>Database</p>
+        </article>
+        <article class="tech-card reveal">
+          <div class="tech-icon">☁</div>
+          <h3>AWS</h3>
+          <p>Cloud</p>
+        </article>
+        <article class="tech-card reveal">
+          <div class="tech-icon">◈</div>
+          <h3>Docker</h3>
+          <p>DevOps</p>
+        </article>
+        <article class="tech-card reveal">
+          <div class="tech-icon">Git</div>
+          <h3>Git</h3>
+          <p>Version control</p>
+        </article>
+      </div>
+
+      <div class="section-heading centered tools-title reveal">
+        <h2><strong>Tools</strong> I use</h2>
+      </div>
+      <div class="tool-grid">
+        <article class="tool-card reveal"><span class="tool-wordmark">PC</span>
+          <p>PyCharm</p>
+        </article>
+        <article class="tool-card reveal"><span class="windows-mark">⊞</span>
+          <p>Windows os</p>
+        </article>
+        <article class="tool-card reveal"><span>◈</span>
+          <p>VS Code</p>
+        </article>
+        <article class="tool-card reveal"><span>◉</span>
+          <p>Postman</p>
+        </article>
+        <article class="tool-card reveal"><span>✣</span>
+          <p>Slack</p>
+        </article>
+        <article class="tool-card reveal"><span>▲</span>
+          <p>Vercel</p>
+        </article>
+        <article class="tool-card reveal"><span class="aws-mark">aws</span>
+          <p>AWS</p>
+        </article>
+      </div>
+
+    </section>
+
+    <section class="activity-section container" aria-labelledby="activity-heading">
+      <div class="activity reveal">
+        <div class="activity-title">
+          <h2 id="activity-heading">Days I <strong>Code</strong></h2>
+        </div>
+        <div class="months">
+          <span>Jan</span><span>Feb</span><span>Mar</span><span>Apr</span><span>May</span><span>Jun</span><span>Jul</span><span>Aug</span><span>Sep</span><span>Oct</span><span>Nov</span><span>Dec</span>
+        </div>
+        <div class="contribution-grid" id="contribution-grid" aria-label="Demo coding activity chart"></div>
+        <div class="activity-legend"><b>2,835 contributions in the last year</b><span>Less
+            <i></i><i></i><i></i><i></i><i></i> More</span></div>
+      </div>
+    </section>
+
+    <section class="contact container" id="contact">
+      <h2 class="reveal">FIND ME ON</h2>
+      <p class="find-subtitle reveal">Feel free to <strong>connect</strong> with me</p>
+      <div class="socials reveal"><a href="#" aria-label="GitHub">GH</a><a href="#" aria-label="LinkedIn">in</a><a
+          href="#" aria-label="YouTube">▶</a><a href="#" aria-label="Instagram">◎</a></div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Designed & built by <strong>Your Name</strong> · © <span id="year"></span></p>
+    <div><a href="#">GitHub</a><a href="#">LinkedIn</a><a href="#top">Top ↑</a></div>
+  </footer>
+  <script src="assets/js/main.js"></script>
+</body>
+
+</html>

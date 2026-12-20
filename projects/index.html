@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Selected software development projects." />
+  <meta name="theme-color" content="#171426" />
+  <title>Projects | Elias Mengestei</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../assets/css/styles.css" />
+</head>
+<body>
+  <canvas id="stars" aria-hidden="true"></canvas>
+  <header class="navbar" id="top">
+    <a class="logo" href="../index.html" aria-label="Elias home"><span>E</span></a>
+    <button class="menu-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links"><i></i><i></i><i></i></button>
+    <nav id="nav-links" aria-label="Main navigation">
+      <a href="../index.html#about"><span>♙</span> About</a>
+      <a class="active-page" href="../projects/index.html"><span>▣</span> Projects</a>
+      <a href="../resume/index.html"><span>▤</span> Resume</a>
+      <a href="../blogs/index.html"><span>◔</span> Blogs</a>
+    </nav>
+  </header>
+
+  <main class="projects-page container">
+    <section class="projects-hero reveal">
+      <h1>My Recent <strong>Works</strong></h1>
+      <p>Here are a few projects I've worked on recently.</p>
+      <div class="project-tabs" role="group" aria-label="Project categories">
+        <button class="active" data-filter="fullstack">Full Stack Projects</button>
+        <button data-filter="cloud">Cloud Projects</button>
+        <button data-filter="mobile">Mobile App Projects</button>
+      </div>
+    </section>
+
+    <section class="project-category-heading reveal">
+      <h2 id="category-title">Full Stack Projects</h2>
+      <p id="category-description">Web applications built with modern frameworks and technologies.</p>
+    </section>
+
+    <section class="project-showcase single-project" aria-live="polite">
+      <article class="showcase-card reveal" data-category="fullstack">
+        <div class="project-image image-icms" role="img" aria-label="Internship and Career Management System project preview">
+          <span>FULL-STACK PLATFORM</span>
+          <div class="icms-preview" aria-hidden="true">
+            <div class="icms-preview-bar"><i></i><i></i><i></i><b>UoG ICMS</b></div>
+            <div class="icms-preview-content">
+              <div class="icms-preview-copy"><small>UNIVERSITY OF GONDAR</small><strong>Internship &amp;<br>Career Management</strong><em>One platform. Four connected roles.</em></div>
+              <div class="icms-preview-panel"><b>Student</b><b>Company</b><b>Faculty</b><b>Admin</b></div>
+            </div>
+          </div>
+        </div>
+        <div class="showcase-body">
+          <h3>Internship &amp; Career Management System</h3>
+          <p>A full-stack University of Gondar platform connecting students, companies, faculty advisors, and administrators. It supports internship and job applications, postings, reports, evaluations, materials, messaging, user management, and role-based workflows.</p>
+          <div class="tags"><span>React 18</span><span>PHP REST API</span><span>MySQL</span><span>Axios</span><span>JWT</span></div>
+          <div class="project-links"><a href="https://github.com/eliasmengestei/Internship-and-Career-Management-System-ICMS-" target="_blank" rel="noopener noreferrer" aria-label="View the ICMS GitHub repository">◉ GitHub</a></div>
+        </div>
+      </article>
+
+      <article class="showcase-card coming-soon-card reveal is-hidden" data-category="cloud">
+        <span class="coming-soon-icon" aria-hidden="true">☁</span>
+        <small>IN DEVELOPMENT</small>
+        <h3>Cloud Projects Coming Soon</h3>
+        <p>I’m currently building and documenting cloud projects. They will be published here when they are ready.</p>
+      </article>
+
+      <article class="showcase-card coming-soon-card reveal is-hidden" data-category="mobile">
+        <span class="coming-soon-icon" aria-hidden="true">▯</span>
+        <small>IN DEVELOPMENT</small>
+        <h3>Mobile App Projects Coming Soon</h3>
+        <p>I’m currently working on mobile app ideas. Finished projects, source code, and demos will appear here soon.</p>
+      </article>
+    </section>
+  </main>
+
+  <footer><p>Copyright © <span id="year"></span> Elias Mengestei</p><div><a href="https://github.com/eliasmengestei" target="_blank" rel="noopener noreferrer">GitHub</a><a href="https://www.linkedin.com/in/elias-mengestei75" target="_blank" rel="noopener noreferrer">LinkedIn</a><a href="#top">Top ↑</a></div></footer>
+  <script src="../assets/js/projects.js"></script>
+</body>
+</html>

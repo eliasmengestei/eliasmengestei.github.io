@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Resume of Elias Mengestei, Full-Stack Developer." />
+  <meta name="theme-color" content="#171426" />
+  <title>Elias Mengestei Resume</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../assets/css/styles.css" />
+</head>
+<body>
+  <canvas id="stars" aria-hidden="true"></canvas>
+  <header class="navbar" id="top">
+    <a class="logo" href="../index.html" aria-label="Elias home"><span>E</span></a>
+    <button class="menu-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links"><i></i><i></i><i></i></button>
+    <nav id="nav-links" aria-label="Main navigation">
+      <a href="../index.html#about"><span>♙</span> About</a>
+      <a href="../projects/index.html"><span>▣</span> Projects</a>
+      <a class="active-page" href="index.html"><span>▤</span> Resume</a>
+      <a href="../blogs/index.html"><span>◔</span> Blogs</a>
+    </nav>
+  </header>
+
+  <main class="resume-view-page container">
+    <div class="resume-view-toolbar reveal">
+      <a href="index.html">← Back</a>
+          <a href="Elias-Mengestei-Resume.pdf" download="Elias-Mengestei-Resume.pdf" type="application/pdf">↓ Download CV</a>
+    </div>
+
+    <article class="resume-document reveal">
+      <header class="resume-document-header">
+        <h1>Elias Mengestei</h1>
+        <p>Full-Stack Developer</p>
+        <span>Node.js, JavaScript, HTML/CSS, SQL, Git, IT Graduate</span>
+      </header>
+
+      <section>
+        <h2>Professional Summary</h2>
+        <p>Full-stack-oriented IT graduate with hands-on experience across both ends of the stack: Node.js, JavaScript, and SQL/MySQL on the backend, and HTML, CSS, and responsive layout on the frontend. This foundation was built through a six-month full-stack development program and a final-year capstone project.</p>
+        <p>Comfortable working with Git, the command line, and REST API fundamentals, with practical infrastructure experience from an internship at Ethiopian Electric Utility involving servers, routers, switches, and enterprise networks. Currently exploring AWS and cloud fundamentals and seeking a full-stack developer role.</p>
+      </section>
+
+      <section>
+        <h2>Technical Skills</h2>
+        <dl class="resume-skills">
+          <div><dt>Frontend</dt><dd>HTML, CSS, JavaScript, responsive web design</dd></div>
+          <div><dt>Backend</dt><dd>Node.js, JavaScript, PHP, Java, core backend concepts</dd></div>
+          <div><dt>Databases</dt><dd>SQL, MySQL, database design, CRUD operations</dd></div>
+          <div><dt>Developer Tools</dt><dd>Git, GitHub, Bash, command line, VS Code, REST API fundamentals</dd></div>
+          <div><dt>Cloud</dt><dd>AWS fundamentals, cloud computing concepts</dd></div>
+          <div><dt>Networking and IT</dt><dd>LAN, WAN, MAN, TCP/IP, router and switch configuration, server configuration, troubleshooting</dd></div>
+        </dl>
+      </section>
+
+      <section>
+        <h2>Project Experience</h2>
+        <div class="resume-entry">
+          <h3>Internship and Career Management System</h3>
+          <p class="resume-entry-meta">Final-Year Project</p>
+          <ul>
+            <li>Built a full-stack platform to centralize internship and career-management workflows for students, advisors, and companies.</li>
+            <li>Designed student applications, advisor review, progress tracking, and feedback features.</li>
+            <li>Applied database-driven application design and core development practices from planning through implementation.</li>
+          </ul>
+        </div>
+        <div class="resume-entry">
+          <h3>EEU Bill Payment Application</h3>
+          <p class="resume-entry-meta">Personal Project, In Progress</p>
+          <ul>
+            <li>Designing a tool to reduce incorrect electricity bill payments by validating customer and account details before submission.</li>
+            <li>Focused on input validation and a safer, more reliable payment workflow.</li>
+          </ul>
+        </div>
+      </section>
+
+      <section>
+        <h2>Professional Experience</h2>
+        <div class="resume-entry">
+          <h3>IT and Networking Intern</h3>
+          <p class="resume-entry-meta">Ethiopian Electric Utility</p>
+          <ul>
+            <li>Worked in LAN, WAN, and MAN environments, assisting with server, router, and switch configuration.</li>
+            <li>Practiced network troubleshooting and observed how infrastructure decisions affect application systems.</li>
+          </ul>
+        </div>
+      </section>
+
+      <section>
+        <h2>Education</h2>
+        <div class="resume-entry compact"><h3>B.Sc. in Information Technology</h3><p>University of Gondar, Graduated 2026</p></div>
+        <div class="resume-entry compact"><h3>Full-Stack Development Program</h3><p>Six-month training</p></div>
+      </section>
+
+      <section>
+        <h2>Certifications and Additional Learning</h2>
+        <ul>
+          <li>Programming Fundamentals, Udacity and 5 Million Ethiopian Coders, October 2024</li>
+          <li>Basic Computer Skills, Andromeda Software and Computer Institute, December 2023 to January 2024</li>
+          <li>AWS and Cloud Computing, ongoing self-directed learning</li>
+        </ul>
+      </section>
+    </article>
+  </main>
+
+  <footer><p>Copyright © <span id="year"></span> Elias</p><div><a href="https://github.com/eliasmengestei" target="_blank" rel="noopener noreferrer">GitHub</a><a href="https://www.linkedin.com/in/elias-mengestei75" target="_blank" rel="noopener noreferrer">LinkedIn</a><a href="#top">Top ↑</a></div></footer>
+  <script src="../assets/js/page.js"></script>
+</body>
+</html>
