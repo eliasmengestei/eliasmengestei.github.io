@@ -80,7 +80,13 @@ footer div{position:absolute;right:max(24px,calc((100% - 1180px)/2))}
 .project-image>strong{font-size:3.2rem;letter-spacing:-.07em}.project-image>small{margin-top:8px;color:rgba(255,255,255,.7)}
 .image-one{background:linear-gradient(145deg,#376493,#c78b00)}.image-two{background:linear-gradient(145deg,#d5d5d5,#242424)}.image-three{background:linear-gradient(145deg,#243149,#445671)}
 .image-icms{padding:28px;background:radial-gradient(circle at 85% 15%,rgba(199,112,240,.26),transparent 30%),linear-gradient(145deg,#171426,#25143a 58%,#4c2764)}
-.forum-cover{display:block;width:min(calc(100% - 40px),430px);height:auto;margin:20px auto 0;border:1px solid rgba(255,255,255,.25)}
+.forum-banner{min-height:280px;display:flex;flex-direction:column;justify-content:center;gap:18px;padding:24px clamp(18px,4vw,38px);background:linear-gradient(#fff 78%,#ebf2f8 78%);color:#101828}
+.forum-banner-brand{display:flex;align-items:center;gap:8px;font-size:.88rem;font-weight:700}
+.forum-banner-brand span{width:28px;height:28px;display:grid;place-items:center;border-radius:7px;background:#ff6b0b;color:#101828}
+.forum-banner-title{font-size:clamp(1.85rem,3.6vw,2.75rem);font-weight:700;line-height:1.05;letter-spacing:-.045em}
+.forum-banner-title strong{display:block;color:#b94400}
+.forum-banner-features{display:flex;flex-wrap:wrap;gap:6px}
+.forum-banner-features span{padding:5px 8px;border:1px solid #d3dfeb;border-radius:6px;background:#f4f7fa;color:#304660;font-size:.72rem;font-weight:600}
 .icms-preview{width:min(100%,430px);overflow:hidden;border:1px solid rgba(255,255,255,.25);border-radius:10px;background:#f8f7fb;color:#171426;box-shadow:0 24px 48px rgba(0,0,0,.35);transform:rotate(-1deg)}
 .icms-preview-bar{height:34px;padding:0 12px;display:flex;align-items:center;gap:6px;background:#21172e;color:#fff}
 .icms-preview-bar i{width:7px;height:7px;border-radius:50%;background:#c770f0}.icms-preview-bar i:nth-child(2){opacity:.65}.icms-preview-bar i:nth-child(3){opacity:.35}.icms-preview-bar b{margin-left:auto;font:600 .55rem "Space Mono";letter-spacing:.08em}
