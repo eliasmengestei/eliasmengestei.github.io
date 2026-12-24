@@ -80,15 +80,7 @@ footer div{position:absolute;right:max(24px,calc((100% - 1180px)/2))}
 .project-image>strong{font-size:3.2rem;letter-spacing:-.07em}.project-image>small{margin-top:8px;color:rgba(255,255,255,.7)}
 .image-one{background:linear-gradient(145deg,#376493,#c78b00)}.image-two{background:linear-gradient(145deg,#d5d5d5,#242424)}.image-three{background:linear-gradient(145deg,#243149,#445671)}
 .image-icms{padding:28px;background:radial-gradient(circle at 85% 15%,rgba(199,112,240,.26),transparent 30%),linear-gradient(145deg,#171426,#25143a 58%,#4c2764)}
-.image-forum{padding:clamp(12px,4vw,28px);background:radial-gradient(circle at 80% 15%,#493166,transparent 60%),linear-gradient(145deg,#171426,#2c1c46)}
-.forum-preview{width:min(100%,430px);overflow:hidden;border:1px solid rgba(255,255,255,.25);border-radius:10px;background:#f8f7fb;color:#241933;box-shadow:0 24px 48px rgba(0,0,0,.35)}
-.forum-preview-header{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:10px 14px;background:#21172e;color:#fff;font-size:.78rem}
-.forum-preview-header span,.forum-preview-ai{display:inline-block;padding:4px 8px;border-radius:5px;background:#eee1f9;color:#512970;font-size:.65rem;font-weight:600}
-.forum-preview-content{padding:14px;text-align:left}
-.forum-preview-content>small{display:block;margin-bottom:5px;color:#6b557e;font-size:.68rem}
-.forum-preview-content>strong{display:block;font-size:.95rem;line-height:1.3}
-.forum-preview-answer{margin:9px 0;padding:7px 9px;border-left:3px solid #a255c9;background:#fff;font-size:.68rem;line-height:1.35}
-.forum-preview-answer p{margin:2px 0 0;color:#51465b}
+.forum-cover{display:block;width:min(calc(100% - 40px),430px);height:auto;margin:20px auto 0;border:1px solid rgba(255,255,255,.25)}
 .icms-preview{width:min(100%,430px);overflow:hidden;border:1px solid rgba(255,255,255,.25);border-radius:10px;background:#f8f7fb;color:#171426;box-shadow:0 24px 48px rgba(0,0,0,.35);transform:rotate(-1deg)}
 .icms-preview-bar{height:34px;padding:0 12px;display:flex;align-items:center;gap:6px;background:#21172e;color:#fff}
 .icms-preview-bar i{width:7px;height:7px;border-radius:50%;background:#c770f0}.icms-preview-bar i:nth-child(2){opacity:.65}.icms-preview-bar i:nth-child(3){opacity:.35}.icms-preview-bar b{margin-left:auto;font:600 .55rem "Space Mono";letter-spacing:.08em}
