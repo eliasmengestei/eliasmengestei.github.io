@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="View or download the résumé of Elias Mengestei, Full-Stack Developer." />
+  <meta name="description" content="View or download the résumé of Elias Mengestei." />
   <meta name="theme-color" content="#171426" />
   <title>Resume | Elias Mengestei</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -25,26 +25,11 @@
   </header>
 
   <main class="resume-page container">
-    <section class="resume-content reveal">
-      <div class="resume-title">
-        <span>CURRICULUM VITAE</span>
-        <h1>My <strong>Resume</strong></h1>
-        <p>Preview my CV below, then download a copy if you would like to keep it.</p>
-      </div>
-
-      <div class="pdf-viewer" aria-label="Elias Mengestei resume preview">
-        <object data="Elias-Mengestei-Resume.pdf#view=FitH&amp;toolbar=1" type="application/pdf">
-          <div class="pdf-fallback">
-            <span>▤</span>
-            <h2>Resume preview unavailable</h2>
-            <p>Your browser cannot display the PDF preview. Open the CV in a new tab instead.</p>
-            <a class="view-cv" href="Elias-Mengestei-Resume.pdf" target="_blank" rel="noopener noreferrer">Open CV</a>
-          </div>
-        </object>
-      </div>
-
+    <section class="resume-content simple-resume reveal">
+      <p class="resume-loading">Resume ready.</p>
       <div class="resume-actions">
-        <a class="download-cv" href="Elias-Mengestei-Resume.pdf" download="Elias-Mengestei-Resume.pdf" type="application/pdf">↓ Download CV</a>
+        <a class="view-cv" href="view.html">View CV →</a>
+        <a class="download-cv" href="Elias-Mengestei-Resume.pdf" download="Elias-Mengestei-Resume.pdf" type="application/pdf" data-resume-download>↓ Download CV</a>
       </div>
     </section>
   </main>

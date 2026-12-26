@@ -172,12 +172,12 @@ footer div{position:absolute;right:max(24px,calc((100% - 1180px)/2))}
 .certificate-placeholder-box small{font-size:.62rem;margin-top:5px}
 @media(max-width:950px){.cert-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:520px){.cert-grid{grid-template-columns:1fr}}
-.resume-page{padding-top:118px;padding-bottom:90px;min-height:calc(100vh - 100px);display:flex;align-items:flex-start;justify-content:center}
+.resume-page{padding-top:82px;padding-bottom:0;min-height:calc(100vh - 100px);display:flex;align-items:flex-start;justify-content:center}
 .simple-resume{min-height:520px;width:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
 .resume-loading{margin:0 0 24px;color:var(--text);font-size:.9rem;font-weight:500}
 .simple-resume .download-cv{margin-top:0;min-width:230px}
 @media(max-width:680px){.simple-resume{min-height:460px}}
-.resume-actions{display:flex;justify-content:center;gap:14px;flex-wrap:wrap;margin-top:24px}
+.resume-actions{display:flex;justify-content:center;gap:14px;flex-wrap:wrap}
 .resume-actions .download-cv{margin:0}
 .view-cv{display:inline-flex;align-items:center;justify-content:center;min-width:230px;padding:13px 24px;border:1px solid rgba(199,112,240,.5);border-radius:5px;color:var(--text);font-weight:600;transition:.25s}
 .view-cv:hover{transform:translateY(-3px);background:rgba(199,112,240,.1);border-color:var(--accent)}
